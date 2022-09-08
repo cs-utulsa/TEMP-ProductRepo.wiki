@@ -16,6 +16,6 @@ _ Where do you want your product to be in the future_
 ## Problem Definition
 _What is the problem that you are trying to solve_ 
 
-##Personas 
+## Personas 
 _Who is the product for? Describe in short 1-2 lines_
 [[User Personas]]
