@@ -5,6 +5,15 @@
 
 **Context:** _1-2 line summary of the product 
 
-## Objectives
-**Goal: ** _What is the product you are intending to make_
-**Vision:**_ Where do you want your product to be in the future_
+# Objectives
+## Goals
+_What is the product you are intending to make_
+
+## Vision
+_ Where do you want your product to be in the future_
+
+# Background
+## Problem Definition
+_What is the problem that you are trying to solve_ 
+##Personas 
+_Who is the product for? Describe in short 1-2 lines_
