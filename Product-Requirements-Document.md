@@ -1,7 +1,7 @@
 # Product Overview
 **Product Title:**
 
-**Development Teams:** _Project team and their roles_
+[[Development Team]]
 
 **External Stakeholders:** _Is there a client requesting this product_
 
