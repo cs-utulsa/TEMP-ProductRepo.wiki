@@ -1,0 +1,2 @@
+# User Personas 
+Who is this user? As early as possible, sometimes even before generating application ideas, the software engineering team should define their user, by way of making a **user persona**.
