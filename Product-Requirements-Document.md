@@ -1,7 +1,7 @@
 # Product Overview
-**Product Title: **
+**Product Title:**
 
-**Development Teams: ** _Project team and their roles_
+**Development Teams:** _Project team and their roles_
 
 **External Stakeholders:** _Is there a client requesting this product_
 
@@ -22,3 +22,13 @@ _What is the problem that you are trying to solve_
 _Who is the product for? Describe in short 1-2 lines_
 
 [[User Personas]]
+
+# Features
+## Minimum Viable Product
+_What are must-haves for the MVP_
+## Additional Features
+_Bullet out additional features_
+
+# Design and User Interaction
+_Briefly describe the overall design_
+_Provide wireframes and mockups_ 
