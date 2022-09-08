@@ -18,4 +18,5 @@ _What is the problem that you are trying to solve_
 
 ## Personas 
 _Who is the product for? Describe in short 1-2 lines_
+
 [[User Personas]]
